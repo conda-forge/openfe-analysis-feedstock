@@ -3,7 +3,7 @@ schema_version: 1
 context:
   python_min: "3.11"
   name: openfe-analysis
-  version: "0.6.0"
+  version: "0.7.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/OpenFreeEnergy/openfe_analysis/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: fa8f90c05584d0dd3e7c4b7d446abe59bb1fcf33403443118eee478378822985
+  sha256: 38560e9bc5cb0d19574de351fa16f5a45b884bbcc7e858fb1789a6a96a9670e1
 
 build:
   number: 0
